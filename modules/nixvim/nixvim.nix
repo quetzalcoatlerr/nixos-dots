@@ -7,6 +7,8 @@
 
     clipboard.providers.wl-copy.enable = true;
 
+    editorconfig.enable = true;
+
     opts = {
       number = true;
       relativenumber = true;
@@ -21,14 +23,14 @@
       {
         mode = "n";
         key = "<leader><leader>";
-        action = "WhichKey";
+        action = "<cmd>WhichKey<cr>";
 
       }
       # --- File Navigation (Neo-tree) ---
       {
         mode = "n";
         key = "e";
-        action = "Neotree toggle";
+        action = "<cmd>Neotree toggle<cr>";
       }
       # --- Telescope ---
       {
@@ -64,8 +66,12 @@
       telescope.enable = true;
       neo-tree.enable = true;
       which-key.enable = true;
-      editorconfig.enable = true;
+<<<<<<< Updated upstream
       lsp-format.enable = true;
+=======
+      editorconfig.enable = true;
+      lsp-format.enabe = true;
+>>>>>>> Stashed changes
     # found a widely used formatting plugin, for future use
     # conform = {
     #   enable = true;
