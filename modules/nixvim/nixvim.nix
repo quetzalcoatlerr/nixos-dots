@@ -22,14 +22,14 @@
       # --- which-key ---
       {
         mode = "n";
-        key = "<leader><leader>";
+        key = "<leader><leader>w";
         action = "<cmd>WhichKey<cr>";
 
       }
       # --- File Navigation (Neo-tree) ---
       {
         mode = "n";
-        key = "e";
+        key = "<leader>e";
         action = "<cmd>Neotree toggle<cr>";
       }
       # --- Telescope ---
@@ -66,12 +66,9 @@
       telescope.enable = true;
       neo-tree.enable = true;
       which-key.enable = true;
-<<<<<<< Updated upstream
       lsp-format.enable = true;
-=======
       editorconfig.enable = true;
       lsp-format.enabe = true;
->>>>>>> Stashed changes
     # found a widely used formatting plugin, for future use
     # conform = {
     #   enable = true;
