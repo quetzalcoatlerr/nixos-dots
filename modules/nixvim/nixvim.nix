@@ -67,8 +67,6 @@
       neo-tree.enable = true;
       which-key.enable = true;
       lsp-format.enable = true;
-      editorconfig.enable = true;
-      lsp-format.enabe = true;
     # found a widely used formatting plugin, for future use
     # conform = {
     #   enable = true;

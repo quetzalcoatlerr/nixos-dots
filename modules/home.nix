@@ -12,6 +12,7 @@
     ./ghostty/ghostty.nix
     ./nixvim/nixvim.nix
     ./yazi/yazi.nix
+    ./bash/bash.nix
   ];
 
   # home packages
@@ -39,36 +40,7 @@
 
   programs.zellij.enable = true;
 
-  programs.bash = {
-    enable = true;
-    enableCompletion = true;
-
-    shellAliases = {
-      lg = "lazygit";
-      ld = "lazydocker";
-      ".." = "cd ..";
-
-      rebuild = "sudo nixos-rebuild switch --flake ~/.dotfiles/#laptop";
-
-      zls = "zellij ls";
-      zmain = "zellij attach -c main";
-
-    };
-
-    initExtra = ''
-      mkcd() {
-        mkdir -p "$1" && cd "$1"
-      }
-
-      crun() {
-        gcc "$1" -Wall -Wextra -o prog && ./prog 
-      }
-
-      drun() {
-        docker run --rm -it "$1" /bin/bash
-      }
-    '';
-  };
+  programs.oh-my-posh.enable = true;
 
   programs.git = {
     enable = true;
